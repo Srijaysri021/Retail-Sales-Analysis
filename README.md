@@ -1,7 +1,5 @@
-# Retail-Sales-Analysis
+# Retail-Sales-Analysis | Power BI
 Interactive Power BI dashboard analyzing retail sales, profitability, regional performance, and payment trends using DAX and data visualization.
-# Retail Sales Analysis | Power BI
-
 An interactive business performance dashboard for retail sales across 2024–2025.
 
 ## Dashboard Preview
