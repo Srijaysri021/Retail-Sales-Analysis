@@ -6,7 +6,7 @@ An interactive business performance dashboard for retail sales across 2024–202
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Dashboard.jpg)
+![Retail Sales Dashboard](Screenshot%202026-12-07%20221057.png)
 
 ## Key Performance Indicators
 
